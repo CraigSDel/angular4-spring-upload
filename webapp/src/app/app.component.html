@@ -1,0 +1,33 @@
+<main class="page">
+  <section class="panel" aria-labelledby="page-title">
+    <p class="eyebrow">File storage</p>
+    <h1 id="page-title">Upload a file</h1>
+    <p class="intro">Choose a file up to 128 KB to store it for this session.</p>
+
+    <form (submit)="$event.preventDefault(); onUpload()">
+      <label for="file">File</label>
+      <input id="file" type="file" (change)="setFile($event)" />
+      <button type="submit" [disabled]="!selectedFile() || isUploading()">
+        {{ isUploading() ? 'Uploading…' : 'Upload file' }}
+      </button>
+    </form>
+
+    <p class="status" role="status" aria-live="polite">{{ status() }}</p>
+
+    <section class="files" aria-labelledby="files-title">
+      <h2 id="files-title">Available files</h2>
+      @if (files().length === 0) {
+        <p class="empty">No files are available.</p>
+      } @else {
+        <ul>
+          @for (file of files(); track file.name) {
+            <li>
+              <span>{{ file.name }}</span>
+              <a [href]="file.downloadUrl">Download</a>
+            </li>
+          }
+        </ul>
+      }
+    </section>
+  </section>
+</main>

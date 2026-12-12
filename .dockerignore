@@ -1,0 +1,11 @@
+.git
+.angular
+target
+webapp/node_modules
+webapp/dist
+webapp/.angular
+webapp/test-results
+webapp/playwright-report
+src/main/resources/static
+src/main/webapp
+upload-dir

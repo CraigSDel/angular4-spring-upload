@@ -1,0 +1,96 @@
+upload-dir/
+target/
+src/main/webapp/
+src/main/resources/static/
+
+!.mvn/wrapper/maven-wrapper.jar
+
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+### NetBeans ###
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# compiled output
+webapp/dist/*
+webapp/tmp/*
+webapp/.angular/
+
+# dependencies
+webapp/node_modules/*
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+webapp/.sass-cache
+webapp/connect.lock
+webapp/coverage/*
+webapp/libpeerconnection.log
+webapp/npm-debug.log
+webapp/testem.log
+webapp/typings
+webapp/coverage
+webapp/test-results/
+webapp/playwright-report/
+webapp/yarn-error.log
+
+# e2e
+webapp/e2e/*.js
+webapp/e2e/*.map
+
+# compiled output
+webapp/dist
+webapp/tmp
+webapp/out-tsc
+
+# System Files
+.DS_Store
+Thumbs.db
